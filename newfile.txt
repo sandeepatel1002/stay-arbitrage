@@ -1,2 +1,3 @@
 This is a sample text file for StayArbitrage.
 Created as newfile.txt.
+added a new line
